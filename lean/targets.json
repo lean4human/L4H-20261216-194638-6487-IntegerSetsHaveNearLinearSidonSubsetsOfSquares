@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-194638-6487-IntegerSetsHaveNearLinearSidonSubsetsOfSquares",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "cc1e1e0632e9df6653660fb81c937d9d1a737bfc60dbe9a7d6ef47d91e592f4a",
+      "source": {
+        "revision": "cc07982ce282c81cddf0afa875e3d3753546ed8a",
+        "path": "README.md",
+        "sha256": "8d4f5f4b764ac261c5eb27f1f5f241c900a1df4cd97335a0b4c377e566537794",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 7, printed p. 109, PDF p. 21, nonlinear-equations paragraph, the near-linear lower bound for the minimum over integer sets.",
+        "prior_credit": "Erdős proposed the uniform strict inequality in 1980. The accepted Epoch AI disproof for initial squares supplies a negative answer by specializing the integer base set to the initial interval."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real $\\varepsilon>0$, is there an integer $N_0\\ge 2$ such that for every integer $N\\ge N_0$ and every $N$-element set $A\\subseteq\\mathbb{Z}$ there is a Sidon set $S\\subseteq\\{a^2:a\\in A\\}$ with $|S|>N^{1-\\varepsilon}$?\n\nFor $N>1$, applying the weak bound at $\\varepsilon/2$ gives $N^{1-\\varepsilon/2}>N^{1-\\varepsilon}$. The strict bound implies the weak bound at the same exponent.",
+          "title": "Do all large integer sets have near-linear Sidon subsets of squares?",
+          "value": "The formula retains the minimum over all integer base sets by placing the threshold before the quantifier over those sets."
+        },
+        "zh": {
+          "statement": "是否对每个实数 $\\varepsilon>0$，都存在整数 $N_0\\ge 2$，使得每个整数 $N\\ge N_0$ 和每个含 $N$ 个元素的集合 $A\\subseteq\\mathbb{Z}$ 都有 Sidon 集 $S\\subseteq\\{a^2:a\\in A\\}$ 满足 $|S|>N^{1-\\varepsilon}$？\n\n当 $N>1$ 时，把弱下界用于 $\\varepsilon/2$ 就得到 $N^{1-\\varepsilon/2}>N^{1-\\varepsilon}$。同一指数下，严格下界直接推出弱下界。",
+          "title": "每个足够大的整数集的平方值中都有近线性规模的 Sidon 子集吗？",
+          "value": "目标把阈值放在底数集合的全称量词之前，保留了对任意整数集取最坏情形的原意。"
+        }
+      }
+    }
+  }
 }
